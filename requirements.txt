@@ -1,0 +1,5 @@
+catboost==1.2.8
+numpy==2.3.4
+pandas==2.3.3
+pyarrow==22.0.0
+transformers==5.12.1

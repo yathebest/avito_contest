@@ -1,0 +1,12 @@
+/.venv/
+__pycache__/
+/data/
+/DS Bootcamp Classic ML + LLM 27w1/
+/artifacts/
+/catboost_info/
+*.cbm
+*.pt
+*.parquet
+*.csv
+*.csv.gz
+/submission-top10.txt
